@@ -1,0 +1,9 @@
+Package: liblzma
+Version: 5.8.2
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 1dd680eb0bc4f99e5ddf14cd3454fd1f94225aeff5974671caea91bd0dc01a8b
+Description: Compression library with an API similar to that of zlib.
+Status: install ok half-installed

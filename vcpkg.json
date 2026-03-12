@@ -1,0 +1,8 @@
+{
+  "name": "cv-character",
+  "version": "1.0.0",
+  "dependencies": [
+    "opencv4",
+    "glfw3"
+  ]
+}

@@ -1,0 +1,9 @@
+Package: tiff
+Version: 4.7.1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 84d0d157709d2afcdd66a6cbf67858ba6da60fbd0168b29e3d1f6e3da99a19d8
+Description: A library that supports the manipulation of TIFF image files
+Default-Features: jpeg, lzma, zip
+Status: install ok half-installed
